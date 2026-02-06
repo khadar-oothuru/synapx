@@ -62,36 +62,11 @@ synapx/
 │   ├── package.json
 │   └── Dockerfile
 ├── sample_fnol/                  # Sample FNOL documents
-├── docker-compose.yml
+|
 └── README.md
 ```
 
 ## 🚀 Quick Start
-
-### Option 1: Docker (Recommended)
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd synapx
-   ```
-
-2. **Set up environment variables**
-   ```bash
-   cp .env.example .env
-   # Edit .env and add your OpenAI API key
-   ```
-
-3. **Start with Docker Compose**
-   ```bash
-   docker-compose up --build
-   ```
-
-4. **Access the application**
-   - Frontend: http://localhost:3000
-   - API Docs: http://localhost:8000/docs
-
-### Option 2: Local Development
 
 #### Backend
 
