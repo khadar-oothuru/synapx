@@ -1,0 +1,84 @@
+FIRST NOTICE OF LOSS (FNOL)
+===========================
+
+CLAIM DATE: January 22, 2026
+CLAIM REFERENCE: FNOL-2026-004
+
+POLICY INFORMATION
+------------------
+Policy Number: AUT-333444555
+Policyholder Name: Emily Chen
+Policy Effective Date: September 1, 2025 - September 1, 2026
+
+INCIDENT DETAILS
+----------------
+Date of Loss: January 21, 2026
+Time of Loss: 8:15 AM
+Location: Corner of 5th Street and Broadway, New York, NY 10012
+
+Description of Incident:
+The insured was crossing the intersection on a green light when a commercial 
+delivery truck ran a red light and struck the insured's vehicle on the driver's 
+side. The insured sustained injuries and was transported to Mount Sinai Hospital.
+The driver of the truck was cited for running a red light.
+
+VEHICLE INFORMATION
+-------------------
+Asset Type: Vehicle
+Year: 2024
+Make: Tesla
+Model: Model 3
+VIN: 5YJ3E1EA5NF123789
+License Plate: NY TESLA01
+
+Damage Description:
+Severe driver's side door and frame damage. Airbags deployed. Vehicle likely 
+a total loss.
+
+Estimated Damage: $45,000
+
+INVOLVED PARTIES
+----------------
+Claimant (Insured):
+Name: Emily Chen
+Phone: (212) 555-9876
+Email: emily.chen@company.com
+Address: 500 Park Avenue, Apt 12B, New York, NY 10022
+Driver's License: NY-CHEN-1234
+
+Third Party (At-fault driver):
+Name: Quick Delivery Services (Company)
+Driver: James Brown
+Phone: (212) 555-1111
+Insurance: Commercial Auto - ABC Insurance Co.
+Policy Number: COM-987654321
+
+Witness:
+Name: David Kim
+Phone: (212) 555-4444
+Address: 25 Broadway, New York, NY 10012
+
+INJURY DETAILS
+--------------
+Injured Party: Emily Chen (Insured/Driver)
+Injuries Sustained: 
+- Broken left arm
+- Multiple lacerations
+- Mild concussion
+Medical Treatment: Admitted to Mount Sinai Hospital
+Current Status: Hospitalized, surgery scheduled
+
+ATTACHMENTS
+-----------
+- Police Report #NYPD-2026-54321
+- Hospital admission records
+- Photos from multiple witnesses
+- Traffic camera footage request pending
+
+CLAIM TYPE: Injury
+
+INITIAL ESTIMATE: $45,000
+
+---
+PRIORITY: This claim involves bodily injury and requires immediate attention.
+Recommend assignment to specialist adjuster.

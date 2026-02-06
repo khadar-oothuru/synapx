@@ -1,0 +1,66 @@
+FIRST NOTICE OF LOSS (FNOL)
+===========================
+
+CLAIM DATE: January 15, 2026
+CLAIM REFERENCE: FNOL-2026-001
+
+POLICY INFORMATION
+------------------
+Policy Number: AUT-789456123
+Policyholder Name: John Michael Smith
+Policy Effective Date: March 1, 2025 - March 1, 2026
+
+INCIDENT DETAILS
+----------------
+Date of Loss: January 14, 2026
+Time of Loss: 2:45 PM
+Location: Intersection of Main Street and Oak Avenue, Springfield, IL 62701
+
+Description of Incident:
+The insured was traveling northbound on Main Street at approximately 25 mph when 
+another vehicle ran a red light at the intersection of Oak Avenue and struck the 
+insured's vehicle on the front passenger side. The impact caused the insured's 
+vehicle to spin and come to rest against a light pole. Police were called to the 
+scene and a report was filed.
+
+VEHICLE INFORMATION
+-------------------
+Asset Type: Vehicle
+Year: 2023
+Make: Toyota
+Model: Camry
+VIN: 4T1B11HK5NU123456
+License Plate: IL ABC1234
+
+Damage Description:
+Front passenger door crushed, front fender damage, headlight broken, minor frame damage.
+
+Estimated Damage: $8,500
+
+INVOLVED PARTIES
+----------------
+Claimant (Insured):
+Name: John Michael Smith
+Phone: (555) 123-4567
+Email: john.smith@email.com
+Address: 123 Maple Lane, Springfield, IL 62701
+Driver's License: S123-4567-8901
+
+Third Party (At-fault driver):
+Name: Robert Johnson
+Phone: (555) 987-6543
+Address: 456 Elm Street, Springfield, IL 62702
+Insurance: State Farm Policy #SF-456789
+
+ATTACHMENTS
+-----------
+- Police Report #2026-00145
+- Photos of vehicle damage (5 images)
+- Witness statement
+
+CLAIM TYPE: Collision
+
+INITIAL ESTIMATE: $8,500
+
+---
+This claim was submitted electronically on January 15, 2026.

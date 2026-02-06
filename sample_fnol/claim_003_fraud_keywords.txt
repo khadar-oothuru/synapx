@@ -1,0 +1,66 @@
+FIRST NOTICE OF LOSS (FNOL)
+===========================
+
+CLAIM DATE: January 20, 2026
+CLAIM REFERENCE: FNOL-2026-003
+
+POLICY INFORMATION
+------------------
+Policy Number: AUT-555888777
+Policyholder Name: Michael Torres
+Policy Effective Date: June 15, 2025 - June 15, 2026
+
+INCIDENT DETAILS
+----------------
+Date of Loss: January 19, 2026
+Time of Loss: 11:30 PM
+Location: Highway 50, near Exit 45, Remote County, NV
+
+Description of Incident:
+The policyholder claims the vehicle was involved in a single-car accident on a 
+remote stretch of Highway 50. According to the statement, the vehicle swerved 
+to avoid a deer and rolled into a ditch. However, witness reports indicate the 
+circumstances appear suspicious and potentially staged. The vehicle was found 
+abandoned and the damage pattern seems inconsistent with the described accident.
+The responding officer noted the damage appeared to be from a different type of 
+impact than described. There are concerns this may be a fraudulent claim due to 
+the inconsistent statements and evidence.
+
+Investigation notes: Multiple inconsistent details in the claimant's account.
+Physical evidence does not match the narrative provided.
+
+VEHICLE INFORMATION
+-------------------
+Asset Type: Vehicle
+Year: 2024
+Make: BMW
+Model: X5
+VIN: 5UXCR6C55N9G12345
+License Plate: NV LUXURY1
+
+Damage Description:
+Total loss claimed. Vehicle appears to have extensive damage to front and sides.
+
+Estimated Damage: $75,000
+
+INVOLVED PARTIES
+----------------
+Claimant (Insured):
+Name: Michael Torres
+Phone: (555) 777-8888
+Email: m.torres@email.com
+Address: 789 Casino Blvd, Las Vegas, NV 89101
+Driver's License: NV-8765432
+
+ATTACHMENTS
+-----------
+- Police Report #NV-2026-0789
+- Photos (quality poor, taken at night)
+- Tow company invoice
+
+CLAIM TYPE: Comprehensive
+
+INITIAL ESTIMATE: $75,000
+
+---
+INTERNAL NOTE: Flag for SIU review - potential fraud indicators

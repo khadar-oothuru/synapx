@@ -1,0 +1,77 @@
+FIRST NOTICE OF LOSS (FNOL)
+===========================
+
+CLAIM DATE: January 25, 2026
+CLAIM REFERENCE: FNOL-2026-005
+
+POLICY INFORMATION
+------------------
+Policy Number: AUT-111222333
+Policyholder Name: Corporate Fleet Services LLC
+Policy Effective Date: January 1, 2026 - January 1, 2027
+
+INCIDENT DETAILS
+----------------
+Date of Loss: January 24, 2026
+Time of Loss: 3:30 PM
+Location: Interstate 95, Mile Marker 215, near Philadelphia, PA
+
+Description of Incident:
+Company vehicle was traveling southbound on I-95 when a tire blowout occurred 
+at highway speed. The driver safely pulled to the shoulder but the vehicle 
+sustained damage during the blowout and subsequent emergency maneuver. The 
+undercarriage was damaged when the driver pulled onto the shoulder area.
+
+VEHICLE INFORMATION
+-------------------
+Asset Type: Vehicle
+Year: 2025
+Make: Ford
+Model: F-250 Super Duty
+VIN: 1FT7W2BT5NEA98765
+License Plate: PA FLEET-42
+
+Damage Description:
+- Right rear tire destroyed
+- Wheel rim damaged
+- Right rear fender damage
+- Undercarriage scraping damage
+- Suspension components need inspection
+
+Estimated Damage: $12,500
+
+INVOLVED PARTIES
+----------------
+Corporate Account:
+Company: Corporate Fleet Services LLC
+Contact: Thomas Anderson (Fleet Manager)
+Phone: (215) 555-6789
+Email: t.anderson@corpfleet.com
+Address: 1000 Industrial Parkway, Philadelphia, PA 19101
+
+Driver at Time of Incident:
+Name: Marcus Williams
+Employee ID: EMP-4567
+Phone: (215) 555-8888
+Driver's License: PA-WILL-7890
+
+ATTACHMENTS
+-----------
+- Photos of tire and vehicle damage
+- Roadside assistance invoice
+- Tow company receipt
+- Tire inspection report (manufacturing defect suspected)
+
+CLAIM TYPE: Collision
+
+INITIAL ESTIMATE: $12,500
+
+SUBROGATION NOTES
+-----------------
+Possible subrogation against tire manufacturer if defect confirmed.
+Tire brand: GoodYear, Model: Wrangler AT
+Tire purchased: November 2025
+Total miles on tire: 2,400
+
+---
+Commercial account - standard processing applies.
